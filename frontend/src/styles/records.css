@@ -1,0 +1,283 @@
+.emptyModule {
+  min-height: calc(100svh - 192px);
+  display: grid;
+  place-items: center;
+  padding: 36px;
+}
+.emptyModule > div {
+  max-width: 510px;
+}
+.emptyModule > div > svg {
+  color: var(--blue);
+  background: #e5f1ff;
+  padding: 12px;
+  width: 56px;
+  height: 56px;
+  border-radius: 16px;
+  margin-bottom: 20px;
+}
+.emptyModule h2 {
+  padding: 0;
+  font-size: 24px;
+  letter-spacing: -0.8px;
+}
+.emptyModule p {
+  padding: 10px 0 24px;
+  font-size: 15px;
+  line-height: 1.65;
+  color: #516682;
+}
+.secondary {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border: 1px solid #cdd9eb;
+  background: white;
+  color: #244467;
+  border-radius: 8px;
+  padding: 0 15px;
+  height: 39px;
+  font-size: 13px;
+  font-weight: 550;
+}
+.secondary:hover {
+  border-color: var(--blue);
+  color: var(--blue);
+}
+body:has(.recordPage) {
+  overflow: hidden;
+}
+form.recordPage {
+  position: fixed;
+  inset: 0;
+  z-index: 45;
+  background: #f3f6fb;
+  display: block;
+  overflow: auto;
+  padding: 0 2.5vw 32px;
+}
+.recordBar,
+.recordActions,
+.imageRow,
+.layoutOptions > div,
+.layoutOptions button {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.recordBar {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  background: inherit;
+  padding: 22px 0;
+  max-width: 1600px;
+  margin: auto;
+}
+.recordBar h2 {
+  font-size: 23px;
+  letter-spacing: -0.7px;
+  padding: 0;
+  margin-right: 6px;
+}
+.recordActions {
+  margin-left: auto;
+}
+.recordBody {
+  max-width: 1600px;
+  margin: auto;
+  padding: 0 clamp(20px, 3vw, 58px) 34px;
+  box-shadow: 0 2px 7px #08284707;
+}
+.recordBody section {
+  padding: 30px 0 34px;
+  border-bottom: 1px solid var(--line);
+}
+.recordBody section:last-child {
+  border: 0;
+}
+.recordBody h3,
+.importer h3 {
+  font-weight: 650;
+  letter-spacing: -0.25px;
+  font-size: 16px;
+  margin-bottom: 22px;
+}
+.recordFields,
+.mapping {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px 5vw;
+}
+.recordFields label {
+  display: grid;
+  align-items: center;
+  grid-template-columns: minmax(120px, 32%) minmax(0, 1fr);
+  gap: 22px;
+  color: #435674;
+  font-weight: 500;
+  text-align: right;
+  font-size: 14px;
+}
+.recordFields :is(input, select, textarea) {
+  font-size: 14px;
+  margin: 0;
+  color: #162f50;
+  min-width: 0;
+  height: 42px;
+  outline: none;
+  box-shadow: 0 1px 3px #06295506;
+  background: white;
+}
+.recordFields :is(input, select, textarea):focus {
+  border-color: var(--blue);
+  box-shadow: 0 0 0 3px #1872ff18;
+}
+.recordFields [aria-required="true"] {
+  border-left: 3px solid #fb774c;
+}
+.recordFields input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--blue);
+}
+.recordFields .description {
+  grid-column: 1/-1;
+  grid-template-columns: minmax(120px, 15%) minmax(0, 1fr);
+}
+.recordFields textarea {
+  height: 100px;
+}
+.photo {
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+  position: relative;
+  width: 72px;
+  height: 72px;
+  background: #edf4ff;
+  border: 1px dashed #8eabd4;
+  color: #3c70c0;
+  border-radius: 50%;
+  overflow: hidden;
+}
+.photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.photo input {
+  opacity: 0;
+  inset: 0;
+  position: absolute;
+  height: 100%;
+  margin: 0;
+  cursor: pointer;
+}
+.imageRow small {
+  color: #72829c;
+}
+.issue {
+  padding: 12px 15px;
+  border-radius: 8px;
+  background: #ffede8;
+  color: #992e13;
+  width: 100%;
+  margin: 10px 0;
+  overflow-wrap: anywhere;
+}
+.layoutOptions > div {
+  margin-top: 16px;
+}
+.layoutOptions > div button {
+  padding: 8px 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+.layoutOptions button[aria-pressed="true"] {
+  background: #e6f0ff;
+  color: #075cba;
+}
+.dialog.importer {
+  width: min(790px, 95vw);
+  display: flex;
+  flex-direction: column;
+}
+.importInner {
+  overflow: auto;
+  padding: 0 24px 24px;
+}
+.importInner p {
+  padding: 0 0 20px;
+  line-height: 1.6;
+}
+.importer footer {
+  border-top: 1px solid var(--line);
+  padding: 16px 24px;
+  margin: 0;
+}
+.importer h3 {
+  margin: 24px 0 14px;
+}
+.mapping {
+  gap: 14px 22px;
+}
+.mapping label {
+  overflow-wrap: anywhere;
+}
+.night .recordPage {
+  background: #091627;
+}
+.night .recordFields :is(label, select, input, textarea),
+.night .secondary {
+  color: #dfebff;
+  background: #15263e;
+  border-color: #405473;
+}
+@media (max-width: 950px) {
+  .recordFields label,
+  .recordFields .description {
+    grid-template-columns: 1fr;
+    gap: 7px;
+    text-align: left;
+  }
+  .recordActions {
+    margin-left: 0;
+  }
+  .recordBar {
+    padding: 12px 0;
+  }
+}
+@media (max-width: 620px) {
+  .recordFields,
+  .mapping {
+    grid-template-columns: 1fr;
+  }
+  .recordActions {
+    gap: 6px;
+  }
+  .recordActions :is(.primary, .secondary) {
+    padding: 0 10px;
+    font-size: 12px;
+  }
+  .recordBar h2 {
+    font-size: 18px;
+  }
+  .recordBar {
+    gap: 8px;
+  }
+  .recordBody section {
+    padding: 20px 0;
+  }
+  .recordBar .link {
+    font-size: 11px;
+  }
+  .emptyModule {
+    padding: 20px;
+  }
+  .emptyModule p {
+    font-size: 14px;
+  }
+}

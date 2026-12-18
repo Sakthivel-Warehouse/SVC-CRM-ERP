@@ -1,0 +1,12 @@
+node_modules
+dist
+.env
+.data
+*.log
+test-results
+
+.env.*
+.vercel/
+*.pem
+*.key
+test-results*/

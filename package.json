@@ -1,0 +1,36 @@
+{
+  "name": "svc-crm",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "test": "playwright test",
+    "build": "tsc && node scripts/build.mjs",
+    "start": "tsx backend/server.ts",
+    "dev": "npm run build && npm start"
+  },
+  "keywords": [],
+  "author": "",
+  "type": "module",
+  "dependencies": {
+    "@fontsource-variable/inter": "^5.3.2",
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "@playwright/test": "^1.66.0",
+    "@types/express": "^5.0.6",
+    "@types/papaparse": "^5.5.3",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "esbuild": "^0.28.2",
+    "express": "^5.3.0",
+    "lucide-react": "^1.94.0",
+    "mongodb": "^7.10.1",
+    "papaparse": "^5.7.2",
+    "postcss": "^8.5.35",
+    "prettier": "^3.10.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tailwindcss": "^3.4.19",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3",
+    "zod": "^4.6.7"
+  }
+}

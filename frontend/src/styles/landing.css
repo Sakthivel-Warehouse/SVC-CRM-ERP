@@ -1,0 +1,608 @@
+.site {
+  --ink: #092d5c;
+  --accent: #0676ec;
+  color: var(--ink);
+  background: white;
+  font-size: 15px;
+  line-height: 1.45;
+}
+.site .wrap {
+  width: min(89%, 1440px);
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.site .top {
+  position: sticky;
+  top: 0;
+  background: white;
+  z-index: 10;
+  border-bottom: 1px solid #e1ebf7;
+}
+.top .wrap {
+  height: 82px;
+}
+.svcmark {
+  display: flex;
+  align-items: center;
+  font-size: 24px;
+  letter-spacing: -1px;
+  font-weight: 800;
+  line-height: 1.12;
+  color: #00367b;
+  white-space: nowrap;
+}
+.svcmark img {
+  width: 66px;
+  margin-left: -7px;
+  mix-blend-mode: multiply;
+}
+.svcmark span {
+  color: #087cf0;
+}
+.svcmark small {
+  display: block;
+  font-size: 10.5px;
+  font-weight: 550;
+  letter-spacing: 0.02px;
+  margin-top: 4px;
+}
+.top nav,
+.top nav > button,
+.actions,
+.site .cta,
+.watch,
+.join small,
+.kicker {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.top nav,
+.actions {
+  position: relative;
+  gap: clamp(18px, 2.4vw, 42px);
+  font-weight: 550;
+  font-size: 14px;
+}
+.site a:hover,
+.site button:hover {
+  color: #0072ec;
+}
+.site .cta {
+  background: #076fe4;
+  color: white;
+  border-radius: 9px;
+  padding: 0 22px;
+  justify-content: center;
+  height: 45px;
+  font-weight: 620;
+  box-shadow: 0 3px 6px #06469b15;
+}
+.site .cta:hover,
+.chat:hover {
+  color: white !important;
+  background: #035cbd;
+}
+.hamb {
+  display: none;
+}
+.drop,
+.svcHelp {
+  position: absolute;
+  top: 36px;
+  background: white;
+  border-radius: 14px;
+  box-shadow: 0 10px 50px #0b376823;
+  padding: 15px;
+  min-width: 220px;
+}
+.drop button {
+  display: block;
+  padding: 10px;
+}
+.hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at 8% 47%, #ffffffbe, transparent 58%),
+    linear-gradient(155deg, #e6f6ff, #c9e8ff 58%, #9bceff);
+}
+.valley {
+  position: absolute;
+  z-index: -1;
+  bottom: -1px;
+  width: 100%;
+  height: min(41%, 29vw);
+  left: 0;
+}
+.hero .wrap {
+  width: min(83%, 1300px);
+  min-height: clamp(710px, calc(100svh - 82px), 940px);
+  padding: 55px 0 90px;
+}
+.pitch {
+  width: 53%;
+  padding-bottom: 6%;
+}
+.kicker {
+  color: #045ebc;
+  font-size: 12px;
+  font-weight: 730;
+  letter-spacing: 1.65px;
+  gap: 11px;
+}
+.kicker span {
+  width: 31px;
+  height: 3px;
+  background: #ff9022;
+  border-radius: 3px;
+}
+.pitch h1 {
+  font-size: clamp(64px, 6.8vw, 107px);
+  letter-spacing: -0.065em;
+  font-weight: 750;
+  line-height: 1.01;
+  margin: 25px 0;
+  color: #072f65;
+}
+.pitch h1 span {
+  color: #0878ed;
+}
+.site p {
+  padding: 0;
+  color: #455f7e;
+  line-height: 1.6;
+}
+.pitch p {
+  max-width: 510px;
+  width: 95%;
+  font-size: clamp(18px, 1.4vw, 22px);
+  letter-spacing: -0.25px;
+  color: #344f70;
+}
+.watch {
+  font-size: 16px;
+  font-weight: 640;
+  gap: 13px;
+  margin-top: 30px;
+  color: #073e81;
+}
+.watch b,
+.chat {
+  border-radius: 50%;
+  background: var(--accent);
+  width: 44px;
+  height: 44px;
+  color: white;
+  display: grid;
+  place-items: center;
+  box-shadow: 0 5px 15px #0757b92e;
+}
+.watch svg {
+  margin-left: 3px;
+}
+.site .join {
+  width: 41%;
+  max-width: 460px;
+  min-width: 380px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: clamp(28px, 2.7vw, 46px);
+  border-radius: 23px;
+  background: #fffffffa;
+  box-shadow:
+    0 20px 65px #10487f26,
+    0 2px 6px #18487e08;
+}
+.site h2 {
+  display: block;
+  padding: 0;
+  font-size: clamp(26px, 2.05vw, 34px);
+  letter-spacing: -1px;
+  font-weight: 710;
+  text-align: center;
+  line-height: 1.2;
+}
+.join p {
+  text-align: center;
+  margin: -10px 0 6px;
+  font-size: 14px;
+}
+.join p button,
+.local,
+.svcHelp button {
+  color: #0469da;
+  font-weight: 620;
+}
+.join label {
+  font-size: 13.5px;
+  font-weight: 580;
+  color: #173152;
+}
+.join label span {
+  font-weight: 400;
+  color: #697c95;
+}
+.join input {
+  background: white;
+  height: 46px;
+  padding: 0 14px;
+  font-size: 14px;
+  border-radius: 9px;
+}
+.pass {
+  position: relative;
+}
+.pass button {
+  position: absolute;
+  right: 13px;
+  top: 19px;
+  color: #7390ac;
+}
+.pass input {
+  padding-right: 44px;
+}
+.join .cta {
+  margin-top: 5px;
+  height: 50px;
+  font-size: 16px;
+}
+.join small {
+  justify-content: center;
+  font-size: 12px;
+  color: #5a718b;
+}
+.join [role="alert"] {
+  color: #ac300d;
+  font-size: 13px;
+}
+.chat {
+  position: fixed;
+  right: 25px;
+  bottom: 22px;
+  z-index: 12;
+  width: 54px;
+  height: 54px;
+  border: 2px solid white;
+}
+.chat svg {
+  width: 24px;
+}
+.svcHelp {
+  position: fixed;
+  inset: auto 22px 90px auto;
+  max-width: min(350px, 90vw);
+  max-height: 72vh;
+  overflow: auto;
+  z-index: 13;
+  padding: 22px;
+  font-size: 14px;
+}
+.blockSvc {
+  text-align: center;
+  padding: 90px 6%;
+  scroll-margin-top: 65px;
+}
+.blockSvc .kicker {
+  justify-content: center;
+  margin-bottom: 16px;
+}
+.blockSvc h2 {
+  font-size: clamp(32px, 3.4vw, 56px);
+  letter-spacing: -0.05em;
+  margin-bottom: 22px;
+}
+.slideButtons {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin: 20px 0;
+}
+.slideButtons button {
+  font-weight: 550;
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-size: 14px;
+}
+.slideButtons .active {
+  background: #e3f1ff;
+  color: #086bcf;
+}
+.frame {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2vw;
+}
+.frame img {
+  width: min(84%, 1100px);
+  border: 6px solid #0a3262;
+  border-radius: 18px;
+  box-shadow: 0 15px 40px #0d4b8e26;
+}
+.frame button {
+  padding: 10px;
+  border-radius: 50%;
+  background: #eff6ff;
+}
+.gallery p {
+  margin: 24px auto 0;
+  text-align: center;
+}
+#benefits {
+  background: #eef7ff;
+}
+.pillars {
+  display: flex;
+  max-width: 1000px;
+  align-items: end;
+  margin: 35px auto 0;
+  justify-content: center;
+}
+.pillars > div {
+  flex: 1;
+  padding: 75px 28px 45px;
+  background: #aed7ff;
+  border-radius: 180px 180px 0 0;
+}
+.pillars > div:nth-child(2) {
+  background: #c6edfd;
+  padding-top: 118px;
+}
+.pillars > div:last-child {
+  background: #ffe0bd;
+  padding-top: 156px;
+}
+.pillars svg {
+  margin: 0 auto 20px;
+}
+.site h3 {
+  font-size: 22px;
+  font-weight: 670;
+  letter-spacing: -0.7px;
+  margin-bottom: 10px;
+}
+#pricing {
+  background: linear-gradient(125deg, #062558, #075ab7);
+  color: white;
+}
+#pricing p,
+#pricing .kicker {
+  color: #dcefff;
+}
+#pricing .cta {
+  margin: 25px auto 0;
+  background: white;
+  color: #075ab7;
+}
+.site details {
+  text-align: left;
+  max-width: 730px;
+  margin: auto;
+  border-bottom: 1px solid #d9e4f1;
+  padding: 18px 0;
+}
+.site summary {
+  cursor: pointer;
+  font-weight: 560;
+}
+.site details p,
+.svcHelp button {
+  margin-top: 12px;
+}
+.bottom {
+  background: #061e43;
+  color: #e8f4ff;
+  padding: 48px 0;
+  font-size: 13px;
+}
+.bottom .wrap {
+  flex-wrap: wrap;
+  gap: 22px;
+}
+.bottom .svcmark {
+  color: white;
+}
+.bottom img {
+  mix-blend-mode: normal;
+  border-radius: 9px;
+  width: 45px;
+  margin-right: 9px;
+}
+.tour {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  display: grid;
+  place-items: center;
+  background: #001c40b8;
+}
+.tour > div {
+  width: min(96%, 1160px);
+  padding: 15px 26px 24px;
+  background: white;
+  border-radius: 18px;
+  max-height: 95vh;
+  overflow: auto;
+}
+.tour img {
+  max-height: 55vh;
+  width: auto;
+  max-width: 85%;
+}
+@media (max-width: 1020px) {
+  .hamb {
+    display: block;
+  }
+  .top nav {
+    display: none;
+  }
+  .top nav.expanded {
+    display: flex;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    padding: 20px;
+    background: white;
+    box-shadow: 0 12px 20px #06366219;
+  }
+  .drop {
+    position: static;
+  }
+  .hero .wrap {
+    width: 91%;
+    gap: 20px;
+  }
+  .pitch h1 {
+    font-size: 6.8vw;
+  }
+  .pitch p {
+    font-size: 16px;
+  }
+  .kicker {
+    font-size: 10px;
+  }
+  .valley {
+    height: 32%;
+  }
+}
+@media (max-width: 760px) {
+  .top .wrap {
+    height: 66px;
+    width: 92%;
+  }
+  .svcmark {
+    font-size: 19px;
+  }
+  .svcmark img {
+    width: 51px;
+  }
+  .svcmark small {
+    font-size: 8.6px;
+  }
+  .actions .cta {
+    display: none;
+  }
+  .hero .wrap {
+    flex-direction: column;
+    gap: 38px;
+    padding: 52px 0 130px;
+  }
+  .pitch {
+    width: 100%;
+    text-align: center;
+    padding: 0;
+  }
+  .pitch h1 {
+    font-size: clamp(48px, 12vw, 76px);
+    margin: 18px 0;
+  }
+  .kicker,
+  .watch {
+    justify-content: center;
+  }
+  .watch {
+    margin: 24px auto 0;
+  }
+  .pitch p {
+    margin: auto;
+    max-width: 410px;
+  }
+  .site .join {
+    min-width: 0;
+    width: 100%;
+    padding: 26px 22px;
+  }
+  .valley {
+    width: 190%;
+    left: -45%;
+    height: 21%;
+  }
+  .pillars {
+    display: block;
+  }
+  .pillars > div:nth-child(n) {
+    border-radius: 30px;
+    padding: 30px;
+    margin: 12px auto;
+  }
+  .blockSvc {
+    padding: 52px 4%;
+  }
+  .frame button {
+    padding: 2px;
+  }
+  .frame img {
+    border-width: 3px;
+    border-radius: 8px;
+    max-width: 78%;
+  }
+  .tour > div {
+    padding: 10px;
+  }
+  .slideButtons {
+    gap: 0;
+  }
+  .slideButtons button {
+    font-size: 12px;
+    padding: 7px;
+  }
+  .chat {
+    right: 12px;
+    bottom: 12px;
+    width: 44px;
+    height: 44px;
+  }
+  .bottom .wrap {
+    flex-direction: column;
+  }
+}
+
+.join .companyUpload {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.companyUpload label {
+  min-width: 0;
+  flex: 1;
+}
+.join .companyUpload input {
+  height: auto;
+  padding: 7px;
+  font-size: 12px;
+  max-width: 100%;
+}
+.companyUpload input::file-selector-button {
+  border: 0;
+  background: #eaf3ff;
+  color: #095dbb;
+  border-radius: 6px;
+  padding: 7px 10px;
+  cursor: pointer;
+  margin-right: 8px;
+}
+.companyUpload img {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+  border: 1px solid #dae6f3;
+  border-radius: 9px;
+}
+.companyUpload button {
+  color: #125eb6;
+  font-size: 12px;
+}
+.companyUpload + small {
+  color: #546987;
+}
+.site form.join {
+  gap: 12px;
+}

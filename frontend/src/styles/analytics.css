@@ -1,0 +1,380 @@
+.dashActions,
+.widget h2,
+.metricValue,
+.goalChart > div,
+.sources,
+.sources > div > div,
+.pickChart button,
+.viewBar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.dashActions {
+  flex-wrap: wrap;
+  margin-bottom: 18px;
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  background: #f5f8fc;
+  padding: 9px 0;
+}
+.dashActions select,
+.viewBar select,
+.tool h2 select {
+  font-weight: 500;
+  font-size: 13px;
+  max-width: 200px;
+  padding: 9px 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: white;
+  height: 39px;
+}
+.dashGrid {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 16px;
+  grid-auto-flow: row;
+}
+.widget {
+  grid-column: span 4;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  min-height: 240px;
+}
+.widget:is(.widget0, .widget1, .widget2, .widget3) {
+  grid-column: span 3;
+  min-height: 146px;
+}
+.widget5 {
+  grid-column: span 8;
+}
+.widget h2 {
+  padding: 0;
+  font-size: 14px;
+  letter-spacing: -0.15px;
+}
+.widget h2 button {
+  opacity: 0.65;
+}
+.widget h2 svg {
+  width: 16px;
+}
+.metricValue {
+  margin: auto 0;
+  gap: 14px;
+}
+.metricValue span {
+  padding: 11px;
+  border-radius: 12px;
+}
+.metricValue strong,
+.goalChart strong {
+  font-size: clamp(19px, 1.65vw, 30px);
+  letter-spacing: -0.8px;
+  overflow-wrap: anywhere;
+}
+.goalChart {
+  margin: auto 0;
+  padding: 10px;
+  text-align: center;
+}
+.goalChart svg {
+  width: min(100%, 245px);
+  margin: 0 auto 12px;
+}
+.goalChart > div {
+  justify-content: space-between;
+  font-size: 12px;
+  flex-wrap: wrap;
+}
+.goalChart small {
+  display: block;
+  margin-top: 14px;
+}
+.targetBar {
+  height: 46px;
+  background: var(--line);
+  margin: 20px 0;
+  border-radius: 6px;
+  position: relative;
+}
+.targetBar > div {
+  height: 100%;
+  background: #12ae93;
+  border-radius: 6px;
+}
+.targetBar:after {
+  content: "";
+  position: absolute;
+  left: 80%;
+  height: 130%;
+  border-left: 2px solid currentColor;
+}
+.performance > div {
+  display: grid;
+  grid-template-columns: 1fr 0.65fr 1.3fr;
+  padding: 13px 0;
+  border-bottom: 1px solid var(--line);
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+.performance > div > :last-child {
+  text-align: right;
+}
+.sources {
+  margin: auto 0;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+.sources > div + div {
+  flex: 1;
+  min-width: 125px;
+}
+.sources > div > div {
+  font-size: 12px;
+  margin: 8px 0;
+  overflow-wrap: anywhere;
+}
+.sources b {
+  margin-left: auto;
+}
+.sources i {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  flex: none;
+}
+.ring {
+  width: 115px;
+  aspect-ratio: 1;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+}
+.ring b {
+  background: white;
+  width: 72%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  margin: 0;
+  display: grid;
+  place-items: center;
+  font-size: 20px;
+}
+.ranking > div {
+  font-size: 13px;
+  margin: 10px 0;
+  overflow-wrap: anywhere;
+}
+.ranking b {
+  float: right;
+}
+.ranking > div > div {
+  margin-top: 9px;
+  background: var(--line);
+  border-radius: 12px;
+  clear: both;
+}
+.ranking > div > div > div {
+  height: 8px;
+  border-radius: 12px;
+}
+.noChart {
+  margin: auto;
+  text-align: center;
+  color: #8092ab;
+}
+.noChart svg {
+  margin: 0 auto 12px;
+  width: 46px;
+  height: 46px;
+  opacity: 0.55;
+}
+.pickChart {
+  padding: 0 20px 15px;
+}
+.pickChart button {
+  width: 100%;
+  justify-content: space-between;
+  border-top: 1px solid var(--line);
+  padding: 10px;
+}
+.pickChart button:hover {
+  background: #117be814;
+}
+.pickChart button:disabled {
+  cursor: default;
+  opacity: 0.55;
+}
+.tool section h3 {
+  padding: 12px;
+  font-weight: 600;
+  color: var(--blue);
+}
+.night .ring b,
+.night .dashActions,
+.night .dashActions select,
+.night .viewBar select,
+.night .tool h2 select {
+  background: #15263e;
+}
+.viewBar {
+  justify-content: flex-end;
+  padding: 18px 0 0;
+  flex-wrap: wrap;
+}
+body:has(.recordPage) main > .content {
+  display: none;
+}
+body:has(.recordPage) header {
+  position: relative;
+  z-index: 47;
+}
+body:has(.recordPage) aside.toggle {
+  z-index: 49;
+}
+form.recordPage {
+  top: 72px;
+  padding: 0 18px 22px;
+}
+.recordPage .recordBody {
+  padding: 0 22px 20px;
+}
+.recordBar {
+  gap: 10px;
+}
+.recordBar h2 {
+  font-size: 20px;
+}
+@media (min-width: 1024px) {
+  main:not(.wide) ~ form.recordPage {
+    left: var(--side);
+  }
+}
+@media (max-width: 1220px) {
+  .widget {
+    grid-column: span 6;
+  }
+  .widget5 {
+    grid-column: span 6;
+  }
+  .metricValue {
+    flex-wrap: wrap;
+  }
+  .widget {
+    padding: 16px;
+  }
+}
+@media (max-width: 900px) {
+  .widget:is(.widget0, .widget1, .widget2, .widget3) {
+    grid-column: span 6;
+  }
+  .dashActions {
+    position: static;
+  }
+}
+@media (max-width: 825px) {
+  form.recordPage {
+    top: 60px;
+  }
+}
+@media (max-width: 620px) {
+  .widget,
+  .widget5 {
+    grid-column: span 12;
+  }
+  .dashGrid {
+    gap: 9px;
+  }
+  .widget h2 {
+    font-size: 13px;
+  }
+  .widget {
+    padding: 12px;
+  }
+  .dashActions {
+    gap: 6px;
+  }
+  .dashActions .secondary,
+  .dashActions .primary {
+    font-size: 12px;
+    padding: 0 9px;
+  }
+  .dashActions select {
+    max-width: 145px;
+  }
+  .viewBar {
+    justify-content: start;
+  }
+  .recordPage {
+    padding: 0 10px 20px !important;
+  }
+  .recordPage .recordBody {
+    padding: 0 14px 20px;
+  }
+  .metricValue span {
+    padding: 6px;
+  }
+  .metricValue {
+    gap: 6px;
+  }
+}
+.clientTab {
+  position: fixed;
+  right: 0;
+  top: 48%;
+  writing-mode: vertical-rl;
+  background: #14335c;
+  color: white;
+  padding: 14px 6px;
+  border-radius: 8px 0 0 8px;
+  font-size: 12px;
+  z-index: 3;
+}
+.clientTab:hover {
+  color: white;
+  background: var(--blue);
+}
+.rulePanel {
+  position: fixed;
+  right: 38px;
+  top: 30%;
+  width: min(340px, 84vw);
+  padding: 19px;
+  z-index: 4;
+  box-shadow: 0 12px 60px #00173540;
+}
+.rulePanel h2,
+.rulePanel p {
+  padding: 0 0 18px;
+}
+.rulePanel label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 0;
+}
+.rulePanel input {
+  width: 16px;
+  margin: 0;
+}
+.viewBar input {
+  padding: 8px;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+}
+@media (max-width: 620px) {
+  .clientTab {
+    font-size: 10px;
+    padding: 8px 2px;
+  }
+}
+@media (min-width: 1024px) {
+  body:has(.recordPage) main:not(.wide) ~ .recordPage .recordFields label {
+    gap: 12px;
+  }
+}

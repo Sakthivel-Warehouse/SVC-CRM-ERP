@@ -1,0 +1,623 @@
+.connect {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  padding: 16px 0;
+}
+.connect > div,
+.swatches,
+.modes,
+.profilePanel > button,
+.tool > button,
+.moduleSearch,
+.modGroup > div {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.connect a,
+.connect button {
+  width: 37px;
+  height: 37px;
+  display: grid;
+  place-items: center;
+  background: white;
+  border: 1px solid #d9e4f3;
+  border-radius: 10px;
+  color: #074488;
+}
+.connect a:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 3px 10px #0077dc55;
+}
+.connect svg {
+  height: 23px;
+  width: 23px;
+}
+.connect .ig {
+  border-radius: 7px;
+  background: linear-gradient(40deg, #ffba18, #f12761 45%, #7337cb);
+}
+.connect img,
+.bottom .connect img {
+  width: 34px;
+  margin: 0;
+  border-radius: 8px;
+}
+.site .bottom > .connect {
+  justify-content: center;
+  margin-bottom: 28px;
+  padding: 0 0 30px;
+  border-bottom: 1px solid #ffffff24;
+}
+.site .svcHelp .connect {
+  gap: 5px;
+}
+.content article > .connect {
+  padding-left: 21px;
+}
+aside .brand {
+  margin: 16px 4px;
+  flex-shrink: 0;
+}
+aside .modules {
+  overflow: auto;
+  min-height: 120px;
+  flex: 1;
+  scrollbar-width: thin;
+  scrollbar-color: #ffffff44 transparent;
+}
+aside section.mt-auto {
+  padding-top: 6px;
+  margin-top: 8px;
+}
+aside button {
+  height: 34px;
+  margin: 1px 0;
+  font-size: 13px;
+  flex-shrink: 0;
+}
+aside button.selected {
+  background: var(--blue);
+}
+aside .modules h4 {
+  margin: 14px 0 8px;
+  padding: 14px 8px 0;
+  border-top: 1px solid #ffffff29;
+  color: #e1edff;
+  font-size: 12px;
+  letter-spacing: 0.4px;
+  text-transform: none;
+}
+.moduleSearch {
+  border-radius: 7px;
+  border: 1px solid #ffffff35;
+  padding: 6px 9px;
+  margin: 6px 4px 10px;
+  color: #cdddf6;
+}
+.moduleSearch input {
+  background: none;
+  min-width: 0;
+  outline: none;
+  font-size: 13px;
+  width: 100%;
+}
+.modGroup > div {
+  gap: 0;
+}
+.modGroup > div button:first-child {
+  flex: 1;
+  width: auto;
+  font-weight: 630;
+  padding: 0 6px;
+}
+.modGroup > div button:first-child svg:first-child {
+  color: #6dafff;
+}
+.modGroup > div button + button {
+  width: 26px;
+  padding: 3px;
+}
+.modGroup > button {
+  padding-left: 30px;
+  color: #cfdbf0;
+}
+.modGroup > button.selected {
+  color: white;
+}
+.modGroup button svg {
+  width: 16px !important;
+}
+.dialog.profileDrawer {
+  position: fixed;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  width: min(410px, 100%);
+  border-radius: 0;
+  max-height: 100%;
+  z-index: 60;
+}
+.profileDrawer h2 {
+  background: #093368;
+  color: white;
+}
+.profilePanel {
+  padding: 24px;
+}
+.identity {
+  padding: 20px;
+  background: var(--blue);
+  color: white;
+  border-radius: 14px;
+  margin-bottom: 15px;
+  overflow-wrap: anywhere;
+}
+.identity b {
+  font-size: 20px;
+}
+.profilePanel > button,
+.tool > button {
+  padding: 14px 0;
+  border-bottom: 1px solid var(--line);
+  width: 100%;
+  text-align: left;
+}
+.profilePanel h3 {
+  margin: 22px 0 12px;
+  font-weight: 630;
+}
+.modes button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  flex: 1;
+  padding: 9px 0;
+  border-radius: 8px;
+  border: 1px solid var(--line);
+}
+.modes button[aria-pressed="true"] {
+  color: white;
+  background: var(--blue);
+}
+.swatches button {
+  border-radius: 100%;
+  width: 29px;
+  height: 29px;
+  color: white;
+}
+.swatches {
+  margin-bottom: 20px;
+}
+.tool {
+  padding: 22px;
+}
+.tool h2,
+.tool p {
+  padding: 0 0 18px;
+}
+.tool > button {
+  justify-content: space-between;
+}
+.tool strong {
+  font-size: 32px;
+}
+.tool pre {
+  overflow: auto;
+}
+.tool progress {
+  accent-color: var(--blue);
+  width: 45%;
+}
+.night {
+  background: #091627;
+  color: #e2ebf7;
+  --line: #334562;
+  color-scheme: dark;
+}
+.night
+  :is(
+    header,
+    article,
+    .range,
+    .toolbar button,
+    .toolbar select,
+    .bg-white,
+    .calendar button,
+    .tip
+  ) {
+  background: #15263e;
+  color: #e4eefb;
+}
+.night
+  :is(
+    th,
+    .search,
+    .badge,
+    .bg-slate-50,
+    tbody tr:hover,
+    kbd,
+    .calendar .today,
+    .hover\:bg-blue-50:hover
+  ) {
+  background: #243958;
+  color: #dae9ff;
+}
+.night
+  :is(
+    .profile,
+    td,
+    td button,
+    .metrics article,
+    .pipeline small,
+    .search input,
+    .legend,
+    .plot,
+    .metrics strong
+  ) {
+  color: #e3edfa;
+}
+.night :is(.metrics small, small, p, .legend, .plot) {
+  color: #adbfd8;
+}
+.night .pipeline small {
+  background: #324a69;
+}
+.night
+  :is(
+    td,
+    th,
+    .gridline,
+    .task,
+    .range,
+    .search,
+    textarea,
+    label input,
+    label select
+  ) {
+  border-color: #354a69;
+}
+.night .link {
+  color: #80c4ff;
+}
+.night input,
+.night select,
+.night textarea {
+  background-color: transparent;
+}
+.night option {
+  background: #15263e;
+}
+@media (max-width: 700px) {
+  .profilePanel {
+    padding: 16px;
+  }
+  .tool h2 {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .connect {
+    gap: 8px;
+  }
+}
+.dialog.profileDrawer {
+  width: min(468px, 100%);
+  display: flex;
+  flex-direction: column;
+  border: none;
+  overflow: hidden;
+  --panel: #f4f7fb;
+  --muted: #566a83;
+  --action: var(--blue);
+}
+.accountScroll {
+  flex: 1;
+  overflow: auto;
+  scrollbar-width: thin;
+  overscroll-behavior: contain;
+}
+.accountTop {
+  background: linear-gradient(
+    130deg,
+    color-mix(in srgb, var(--blue), #06224b 70%),
+    color-mix(in srgb, var(--blue), #00377c 26%)
+  );
+  padding: 38px 30px 86px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 19px;
+  color: #fff;
+}
+.accountTop > button {
+  position: absolute;
+  right: 18px;
+  top: 15px;
+  color: white;
+}
+.portrait {
+  width: 62px;
+  flex: none;
+  aspect-ratio: 1;
+  background: #e9f2ff;
+  border: 5px solid #ffffff35;
+  background-clip: padding-box;
+  color: #073b78;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  font-size: 22px;
+  font-weight: 700;
+}
+.accountName {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.accountName b {
+  font-size: 19px;
+}
+.accountName select {
+  font-size: 13px;
+  padding: 6px 9px;
+  margin-top: 10px;
+  border: 1px solid #ffffff90;
+  background: #ffffff12;
+  color: white;
+  border-radius: 7px;
+  max-width: 100%;
+}
+.accountName option {
+  color: #173150;
+  background: white;
+}
+.copyId,
+.edition > div,
+.onboard,
+.onboard button,
+.tone,
+.tone label,
+.helpGrid a,
+.helpGrid button,
+.accountFoot,
+.accountFoot button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.copyId {
+  margin-top: 7px;
+  font-size: 13px;
+  color: #e6f4ff;
+}
+.copyId:hover {
+  color: white;
+}
+.accountContent {
+  position: relative;
+  padding: 0 23px 28px;
+  margin-top: -60px;
+}
+.edition {
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 7px 25px #07295720;
+  padding: 15px;
+  border: 1px solid var(--line);
+}
+.edition > div:first-child {
+  background: var(--panel);
+  font-weight: 510;
+  color: var(--muted);
+  border-radius: 8px;
+  padding: 10px 12px;
+  font-size: 13px;
+}
+.edition > div + div {
+  margin-top: 14px;
+}
+.edition strong {
+  font-size: 16px;
+}
+.edition svg {
+  color: var(--action);
+}
+.edition .secondary {
+  margin-left: auto;
+  color: var(--action);
+  height: 34px;
+}
+.edition .inquiry {
+  display: grid;
+  padding: 10px;
+  font-size: 13px;
+  color: var(--muted);
+}
+.onboard {
+  border: 1px solid var(--action);
+  border-radius: 12px;
+  margin-top: 20px;
+  padding: 15px;
+  background: var(--panel);
+  justify-content: space-between;
+  color: var(--action);
+}
+.onboard button {
+  text-align: left;
+  align-items: start;
+}
+.onboard small {
+  display: block;
+  font-size: 13px;
+  margin-top: 5px;
+  color: var(--muted);
+}
+.appearance {
+  background: var(--panel);
+  border-radius: 14px;
+  padding: 19px;
+  margin: 24px 0;
+}
+.accountContent h3 {
+  font-weight: 640;
+  font-size: 16px;
+}
+.appearance .modes {
+  gap: 0;
+  border: 1px solid var(--line);
+  padding: 4px;
+  border-radius: 50px;
+  margin: 14px 0 23px;
+}
+.appearance .modes button {
+  border: none;
+  border-radius: 50px;
+  font-weight: 550;
+}
+.tone {
+  gap: 17px;
+}
+.tone h3 {
+  margin-right: auto;
+}
+.tone label {
+  font-size: 14px;
+  gap: 7px;
+  cursor: pointer;
+}
+.tone input {
+  margin: 0;
+  width: 17px;
+  height: 17px;
+  accent-color: var(--blue);
+}
+.appearance .swatches {
+  margin: 18px 0 3px;
+  gap: 5px;
+  display: grid;
+  grid-template-columns: repeat(13, 1fr);
+}
+.appearance .swatches button {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  display: grid;
+  place-items: center;
+}
+.swatches button[aria-pressed="true"] {
+  outline: 2px solid var(--action);
+  outline-offset: 2px;
+}
+.swatches button svg {
+  stroke-width: 3;
+}
+.helpGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px 10px;
+  margin-top: 22px;
+}
+.helpGrid svg,
+.accountFoot svg {
+  width: 19px;
+  height: 19px;
+  color: var(--action);
+}
+.helpGrid a:hover {
+  color: var(--action);
+}
+.accountFoot {
+  padding: 19px 23px;
+  justify-content: space-between;
+  border-top: 1px solid var(--line);
+  box-shadow: 0 -3px 15px #1231;
+  position: relative;
+  font-weight: 550;
+}
+.accountFoot button:last-child svg {
+  color: #e34a36;
+}
+.night .dialog.profileDrawer {
+  --panel: #20334f;
+  --muted: #bfd0e8;
+  --action: #8dcaff;
+}
+.night .edition {
+  background: #15263e;
+}
+.night .accountName option {
+  background: #15263e;
+  color: white;
+}
+aside {
+  background: linear-gradient(
+    165deg,
+    color-mix(in srgb, var(--blue), #071e42 78%),
+    #081e43
+  );
+}
+.liteNav aside {
+  background: color-mix(in srgb, var(--blue), white 94%);
+  color: #12335a;
+  border-right: 1px solid #dce6f1;
+}
+.liteNav
+  aside
+  :is(
+    button:not(.selected),
+    .brand span,
+    .brand > div > div,
+    .moduleSearch,
+    .moduleSearch input,
+    h4
+  ) {
+  color: #193d62;
+}
+.liteNav aside .moduleSearch,
+.liteNav aside section.mt-auto,
+.liteNav aside h4 {
+  border-color: #cddbea;
+}
+.liteNav aside button:not(.selected):hover,
+.liteNav aside button:not(.selected) small {
+  background: #dceafd;
+  color: #083269;
+}
+.liteNav .moduleSearch input::placeholder {
+  color: #637992;
+}
+@media (max-width: 420px) {
+  .accountContent {
+    padding: 0 13px 24px;
+  }
+  .accountTop {
+    padding-left: 17px;
+    gap: 12px;
+  }
+  .appearance {
+    padding: 14px;
+  }
+  .appearance .swatches {
+    grid-template-columns: repeat(8, 26px);
+    gap: 9px;
+  }
+  .helpGrid {
+    font-size: 13px;
+  }
+  .edition strong {
+    font-size: 14px;
+  }
+  .appearance .modes button {
+    font-size: 13px;
+  }
+  .accountFoot {
+    padding: 18px 14px;
+  }
+}
+@media (max-width: 345px) {
+  .appearance .swatches {
+    grid-template-columns: repeat(7, 25px);
+  }
+}

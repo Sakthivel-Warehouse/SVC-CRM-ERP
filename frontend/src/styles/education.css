@@ -1,0 +1,114 @@
+.edu {
+  min-height: 100vh;
+  background: #f3f7fc;
+  color: #132f53;
+}
+.eduTop,
+.eduTabs,
+.eduTools {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+.eduTop {
+  background: #092951;
+  color: white;
+  padding: 20px 4%;
+}
+.eduTop strong {
+  font-size: 18px;
+  margin-right: auto;
+}
+.eduTop span {
+  text-transform: capitalize;
+  background: #254b78;
+  padding: 6px 12px;
+  border-radius: 16px;
+}
+.eduBody {
+  margin: auto;
+  width: 93%;
+  max-width: 1550px;
+  padding: 24px 0;
+}
+.eduTabs {
+  border-bottom: 1px solid #ccdcec;
+  gap: 6px;
+}
+.eduTabs button {
+  padding: 12px;
+  font-weight: 550;
+  border-bottom: 3px solid transparent;
+}
+.eduTabs button[aria-pressed="true"] {
+  color: #1262ce;
+  border-color: currentColor;
+}
+.eduTools {
+  margin: 26px 0;
+}
+.eduTools h1 {
+  margin-right: auto;
+}
+.edu input:not([type="checkbox"]),
+.edu select,
+.edu textarea {
+  border: 1px solid #ccd9ea;
+  background: white;
+  color: #132f53;
+  max-width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+}
+.edu article,
+.edu form {
+  background: white;
+  color: #132f53;
+  border: 1px solid #dfebf5;
+  padding: 20px;
+  margin: 16px 0;
+  border-radius: 14px;
+  overflow-wrap: anywhere;
+}
+.edu form {
+  grid-template-columns: repeat(auto-fit, minmax(min(225px, 100%), 1fr));
+  align-items: end;
+}
+.edu p {
+  padding: 10px 0;
+  white-space: pre-wrap;
+  color: #536982;
+}
+.edu [role="alert"] {
+  color: #a22;
+}
+.edu a,
+.edu td button {
+  color: #1163cf;
+  text-decoration: underline;
+}
+.edu h2 {
+  font-weight: 650;
+  font-size: 19px;
+  margin-top: 12px;
+}
+.edu td,
+.edu th {
+  font-size: 14px;
+  padding: 14px;
+}
+.edu table {
+  color: #213e60;
+}
+.eduEntry {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 15px;
+  padding: 20px;
+  margin-bottom: 18px;
+}
+.eduEntry b {
+  margin-right: auto;
+}
